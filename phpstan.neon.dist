@@ -1,0 +1,7 @@
+includes:
+	- vendor/trafficflowhq/trafficflow-dev-toolbox/phpstan/base.neon
+
+parameters:
+	paths:
+		- trafficflow-mail-log.php
+		- includes

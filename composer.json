@@ -1,0 +1,38 @@
+{
+	"name": "trafficflowhq/trafficflow-mail-log",
+	"description": "Keeps test sites from mailing real people: every mail is logged in wp-admin instead of being sent.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "TrafficFlow GmbH",
+			"homepage": "https://trafficflow.ch"
+		}
+	],
+	"repositories": [
+		{
+			"type": "vcs",
+			"url": "https://github.com/trafficflowhq/trafficflow-dev-toolbox"
+		}
+	],
+	"require-dev": {
+		"trafficflowhq/trafficflow-dev-toolbox": "2.0.0"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"pestphp/pest-plugin": true,
+			"phpstan/extension-installer": true
+		},
+		"platform": {
+			"php": "8.3"
+		},
+		"sort-packages": true
+	},
+	"scripts": {
+		"lint:php": "phpcs",
+		"phpcbf": "phpcbf",
+		"phpstan": "phpstan analyse --memory-limit=1G",
+		"test:php": "pest"
+	}
+}
