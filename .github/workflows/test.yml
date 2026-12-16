@@ -1,0 +1,19 @@
+name: Test
+
+on:
+  pull_request:
+  push:
+    branches: [trunk]
+  workflow_dispatch:
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/trunk' }}
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    name: Unit tests (Pest)
+    uses: trafficflowhq/trafficflow-dev-toolbox/.github/workflows/test.yml@v2.0.0
