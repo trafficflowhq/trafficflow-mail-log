@@ -60,7 +60,7 @@ Mail sent with PHP's `mail()` directly, outside WordPress, is not covered.
 
 ## Development
 
-Lint rules, tests and the release come from the [TrafficFlow Dev Toolbox](https://github.com/trafficflowhq/trafficflow-dev-toolbox) at `v2.1.0`.
+Lint rules, tests and the release come from the [TrafficFlow Dev Toolbox](https://github.com/trafficflowhq/trafficflow-dev-toolbox) at `2.1.0`.
 
 ```bash
 composer install
@@ -82,11 +82,11 @@ msgfmt -c -o languages/trafficflow-mail-log-de_DE.mo languages/trafficflow-mail-
 2. After the merge, tag the merge commit with the same version:
 
     ```bash
-    git tag v1.0.1
+    git tag 1.0.1
     ```
 
     ```bash
-    git push origin v1.0.1
+    git push origin 1.0.1
     ```
 
 3. The release workflow builds `trafficflow-mail-log.zip` and attaches it to the GitHub release. Each shop takes it in its own update PR. Never change the plugin inside a shop repo.
