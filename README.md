@@ -60,7 +60,7 @@ Mail sent with PHP's `mail()` directly, outside WordPress, is not covered.
 
 ## Development
 
-Lint rules, tests and the release come from the [TrafficFlow Dev Toolbox](https://github.com/trafficflowhq/trafficflow-dev-toolbox) at `v2.0.0`.
+Lint rules, tests and the release come from the [TrafficFlow Dev Toolbox](https://github.com/trafficflowhq/trafficflow-dev-toolbox) at `v2.1.0`.
 
 ```bash
 composer install
