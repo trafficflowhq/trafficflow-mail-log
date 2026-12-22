@@ -16,7 +16,7 @@
 		}
 	],
 	"require-dev": {
-		"trafficflowhq/trafficflow-dev-toolbox": "2.1.0"
+		"trafficflowhq/trafficflow-dev-toolbox": "2.2.0"
 	},
 	"config": {
 		"allow-plugins": {
