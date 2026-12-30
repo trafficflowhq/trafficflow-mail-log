@@ -1,5 +1,10 @@
 # TrafficFlow Mail Log
 
+[![Test](https://github.com/trafficflowhq/trafficflow-mail-log/actions/workflows/test.yml/badge.svg?branch=trunk)](https://github.com/trafficflowhq/trafficflow-mail-log/actions/workflows/test.yml?query=branch%3Atrunk)
+[![Lint](https://github.com/trafficflowhq/trafficflow-mail-log/actions/workflows/lint.yml/badge.svg?branch=trunk)](https://github.com/trafficflowhq/trafficflow-mail-log/actions/workflows/lint.yml?query=branch%3Atrunk)
+[![Build](https://github.com/trafficflowhq/trafficflow-mail-log/actions/workflows/build.yml/badge.svg?branch=trunk)](https://github.com/trafficflowhq/trafficflow-mail-log/actions/workflows/build.yml?query=branch%3Atrunk)
+[![Release](https://github.com/trafficflowhq/trafficflow-mail-log/actions/workflows/release.yml/badge.svg)](https://github.com/trafficflowhq/trafficflow-mail-log/actions/workflows/release.yml)
+
 Keeps test sites from mailing real people. Outside production, every mail WordPress sends is stored in `Tools` → `Mail Log` instead of being sent, with a safe preview. On request it forwards every mail to one team inbox. On production it can keep a copy of every mail sent.
 
 Plugin folder, text domain and release zip: `trafficflow-mail-log`.
